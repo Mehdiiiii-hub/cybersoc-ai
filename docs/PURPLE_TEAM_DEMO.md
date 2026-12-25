@@ -38,6 +38,8 @@ for p in 123456 password root toor admin letmein qwerty abc123 \
 done
 ```
 
+![SSH brute force — burst of failed root authentications in the target's log](screenshots/01-attack-bruteforce.png)
+
 **Real-world finding — OpenSSH 10 `PerSourcePenalties`.** Modern OpenSSH ships
 with built-in brute-force mitigation: after a few failed authentications it
 *drops* subsequent connections from the same source (`drop connection ...
@@ -72,6 +74,8 @@ pipeline runs automatically:
    inside a sliding 5-minute window to detect brute force.
 4. `utils/mitre.py` → maps the activity to MITRE ATT&CK techniques.
 
+![CyberSOC AI — parsed events, severity breakdown, and per-event scoring](screenshots/02-detection-overview.png)
+
 ---
 
 ## 4. Results
@@ -90,6 +94,8 @@ pipeline runs automatically:
 
 - **T1110 — Brute Force** (Credential Access) — *Adversaries may use brute force
   techniques to gain access to accounts.*
+
+![Source IP correlation, CRITICAL verdict, and MITRE ATT&CK T1110 mapping](screenshots/03-correlation-mitre.png)
 
 ---
 
